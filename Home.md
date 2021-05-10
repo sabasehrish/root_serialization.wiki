@@ -33,17 +33,17 @@ At the stage, the cce-ios directory will have the following three directories:
 
 ` CMSSW_11_2_0_pre6  HighFive root_serialization`
 
-### Setting up environment
+### Setting up environment, this is needed every time in a new shell. 
 
 We need to load few modules that are needed. 
 
 * `module swap PrgEnv-intel/6.0.5 PrgEnv-cray/6.0.9`
 
-* `module load cray-hdf5-parallel/1.12.0.0`
+* `module load cray-hdf5/1.12.0.0` 
 
 * `module load cmake/3.14.4`
 
-Setting up cms environment as follows, assuming you are in cce-ios directory:
+Setting up cms environment as follows, assuming you are in a directory named cce-ios:
 
 * `source /cvmfs/cms.cern.ch/cmsset_default.sh`
 
@@ -59,19 +59,13 @@ Set up environment variables, these are for HDFoutputer, eventually we will upda
 
 * `export HDF5_INC=$HDF5_DIR/include`
 
-* `export MPICH_LIB=$MPICH_DIR/lib`
-
-* `export MPICH_INC=$MPICH_DIR/include`
-
-Now in the root_serialization directory, create a build directory and follow the steps:
-
-* ` cd root_serialization `
+Now in the cce-ios directory, create a build directory and follow the steps:
 
 * `mkdir build`
 
 * `cd build`
 
-* `cmake ../`
+* `cmake ../root_serialization/ -DHIGHFIVE_INC=$HIGHFIVE_INC -DROOT_DIR=$ROOTSYS/cmake -Dzstd_DIR=/cvmfs/cms.cern.ch/slc7_amd64_gcc820/external/zstd/1.4.5/lib/cmake/zstd`
 
 * `make `
 
