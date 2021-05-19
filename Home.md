@@ -77,3 +77,10 @@ For writing an HDF5 output file, look at the ReadMe for details on each option.
 
 Or for writing a root output file
 * `./threaded_io_test RepeatingRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 -1 10 RootOutputer=/global/cscratch1/sd/ssehrish/outtest.root`
+
+For reading an HDF5 input file and writing either a root file or an HDF5 file
+
+* `./threaded_io_test HDFSource=test.h5 1 1 -1 10 HDFOutputer=outtest.h5`
+
+* `./threaded_io_test HDFSource=test.h5 1 1 -1 10 RootOutputer=outtest.root`
+
