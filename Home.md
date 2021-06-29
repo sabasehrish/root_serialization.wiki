@@ -1,5 +1,19 @@
 Welcome to the root_serialization wiki!
 
+## Building code on Cori
+
+* git checkout feature/hdf5_writer
+
+* module load cmake/3.20.2
+
+* make a separate build directory for out of source build and cd into it. 
+
+* module load gcc/9.3.0
+
+* cmake ../root_serialization -DROOT_DIR=/cvmfs/larsoft.opensciencegrid.org/products/root/v6_22_06a/Linux64bit+3.10-2.17-e20-p383b-prof/cmake
+
+
+
 ## Building and running code on Cori
 This is work in progress, and instructions may evolve over time. 
 
