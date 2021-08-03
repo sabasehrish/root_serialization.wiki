@@ -14,7 +14,8 @@ Welcome to the root_serialization wiki!
 
 * We are now using root version built via spack native on Cori (by Patrick Gartung), here is the final cmake command with all the necessary cmake variables: 
 
-`cmake ../root_serialization/ -Dzstd_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/zstd-1.5.0-4mdd6ciw3hm5fqbpvipb5vxg3sbipvd4/lib64/cmake/zstd/ -DROOT_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.00-pndv2j6sc2uysn56knwi26ogpxdbg6g7/cmake/ -DCMAKE_PREFIX_PATH=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/lz4-1.9.3-gkvb5log7gbikp5bcn4fn5kjchic32g6/ -DTBB_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/intel-tbb-2020.3-qsibxepwtm23252wj4ajiyn4s7kgrpvo/cmake/ -Dnlohmann_json_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/nlohmann-json-3.9.1-vomlzbroxofzwy65k66itu4atq4dqxh4/lib64/cmake/nlohmann_json/ -DHDF5_DIR=${HDF5_DIR}`
+` cmake ../root_serialization/ -Dzstd_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/zstd-1.5.0-4mdd6ciw3hm5fqbpvipb5vxg3sbipvd4/lib64/cmake/zstd/ -DROOT_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-6ocvs2nuymrnucatug7n74qc7wmfnufh/cmake -DTBB_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/intel-tbb-2020.3-qsibxepwtm23252wj4ajiyn4s7kgrpvo/cmake -DCMAKE_PREFIX_PATH=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/lz4-1.9.3-gkvb5log7gbikp5bcn4fn5kjchic32g6 -Dnlohmann_json_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/nlohmann-json-3.9.1-vomlzbroxofzwy65k66itu4atq4dqxh4/lib64/cmake/nlohmann_json -DCMAKE_CXX_COMPILER=/opt/gcc/10.1.0/bin/gcc -DHDF5_DIR=${HDF5_DIR}
+`
 
 * make -j10
 
