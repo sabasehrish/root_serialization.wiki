@@ -23,10 +23,10 @@ Welcome to the root_serialization wiki!
 
 ## Running code on Cori
 
-`export LD_LIBRARY_PATH=/opt/cray/job/2.2.4-7.0.1.1_3.50__g36b56f4.ari/lib64:/opt/intel/compilers_and_libraries_2019.3.199/linux/compiler/lib/intel64:/opt/intel/compilers_and_libraries_2019.3.199/linux/mkl/lib/intel64:/usr/common/software/darshan/3.2.1/lib:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/lib:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/lib
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/lib:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/lib
 `
 
-`export ROOT_INCLUDE_PATH=:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/src:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fmt-8.0.1-5bptgwru6v4nse2f2wekkzklzqsrwjac/include:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/include
+`export ROOT_INCLUDE_PATH=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/src:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fmt-8.0.1-5bptgwru6v4nse2f2wekkzklzqsrwjac/include:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/include
 `
 
 `./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10 HDFOutputer=reco.h5`
