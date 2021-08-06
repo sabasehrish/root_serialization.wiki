@@ -29,4 +29,4 @@ Welcome to the root_serialization wiki!
 `export ROOT_INCLUDE_PATH=:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/src:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fmt-8.0.1-5bptgwru6v4nse2f2wekkzklzqsrwjac/include:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/include
 `
 
-`./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10`
+`./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10 HDFOutputer=reco.h5`
