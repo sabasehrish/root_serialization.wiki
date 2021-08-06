@@ -28,3 +28,5 @@ Welcome to the root_serialization wiki!
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$(spack location -i fwdata)/lib:$(spack location -i root)/lib:$(spack location -i lz4)/lib`
 
 `export ROOT_INCLUDE_PATH=$ROOT_INCLUDE_PATH:$(spack location -i fwdata)/src:$(spack location -i fmt)/include:$(spack location -i root)/include`
+
+`./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10`
