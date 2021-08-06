@@ -20,3 +20,11 @@ Welcome to the root_serialization wiki!
 * make -j10
 
 * ctest -j10 
+
+## Running code on Cori
+
+`source ~gartung/spack/share/spack/setup-env.sh`
+
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$(spack location -i fwdata)/lib:$(spack location -i root)/lib:$(spack location -i lz4)/lib`
+
+`export ROOT_INCLUDE_PATH=$ROOT_INCLUDE_PATH:$(spack location -i fwdata)/src:$(spack location -i fmt)/include:$(spack location -i root)/include`
