@@ -30,3 +30,7 @@ Welcome to the root_serialization wiki!
 ## Running code on Cori
 
 `./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10 HDFOutputer=reco.h5`
+
+`./threaded_io_test HDFSource=reco.h5 1 1 0 10 HDFOutputer=reco2.h5`
+
+`./threaded_io_test HDFSource=reco.h5 1 1 0 10 PDSOutputer=reco.pds`
