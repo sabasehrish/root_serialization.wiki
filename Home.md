@@ -12,6 +12,8 @@ Welcome to the root_serialization wiki!
 
 * module load cray-hdf5/1.12.0.0
 
+* module swap PrgEnv-intel/6.0.5 PrgEnv-gnu/6.0.9 
+
 * We are now using root version built via spack native on Cori (by Patrick Gartung), here is the final cmake command with all the necessary cmake variables: 
 
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/fwdata-master-wcv3q3c5u7nglhqpw5pmrba3bxr55pjl/lib:/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-10.1.0/root-6.24.02-hxlthr6nsw7kyndfjb5ef326tdjdya3k/lib
