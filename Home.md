@@ -2,7 +2,7 @@ Welcome to the root_serialization wiki!
 
 ## Building code on Cori 
 
-* git clone https://hep-cce2/root_serialization
+* git clone https://github.com/hep-cce2/root_serialization
 
 * make a separate build directory for out of source build and cd into it. 
 
