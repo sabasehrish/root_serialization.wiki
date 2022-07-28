@@ -37,3 +37,5 @@ cmake ../root_serialization/ -Dzstd_DIR=/global/u1/g/gartung/spack/opt/spack/cra
 `./threaded_io_test HDFSource=reco.h5 1 1 0 10 HDFOutputer=reco2.h5`
 
 `./threaded_io_test HDFSource=reco.h5 1 1 0 10 PDSOutputer=reco.pds`
+
+`srun -n 4 ./mpi/mpi_threaded_io_test --mode=2 --source=RepeatingRootSource --ilist=input.txt --jt=64 --scale=0. --je=1 --nevents=1280 --useIMT=false --outputtype=PHDFBatchEventsOutputer --olist=output.txt`
