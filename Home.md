@@ -10,7 +10,7 @@ Welcome to the root_serialization wiki!
 
 * spack env activate root-serialization-framework
 
-* module load cmake/3.20.2
+* module load cmake
 
 * module load cray-hdf5-parallel
 
@@ -19,7 +19,7 @@ Welcome to the root_serialization wiki!
 * We are now using root version built via spack native on Cori (by Patrick Gartung), here is the final cmake command with all the necessary cmake variables: 
 
 ```
-cmake ../root_serialization/ -Dzstd_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/zstd-1.5.0-xio7hqq2lqv6twpxjbi3n2bbu6kmrzfx/lib/cmake/zstd  -DROOT_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/root-6.26.00-5bqqtsrl2kjwjawszrj5dqyking2ykyl/cmake -DTBB_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/intel-tbb-2021.3.0-m7mebj7ify5cexox3vrqu4tm4stmjvvr/lib64/cmake/TBB -DCMAKE_PREFIX_PATH="/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/lz4-1.9.3-kkxjuyx54ayccky3ltv3tsaxgq6luyhh;/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/zstd-1.5.0-xio7hqq2lqv6twpxjbi3n2bbu6kmrzfx" -Dnlohmann_json_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/nlohmann-json-3.10.4-sn5qoaotixgvcu55m2gqjjhri447izjw/lib64/cmake/nlohmann_json -DCMAKE_CXX_COMPILER=/opt/gcc/11.2.0/bin/gcc -DHDF5_DIR=${HDF5_DIR} -DMPI_DIR=$CRAY_MPICH_DIR -DCMAKE_BUILD_TYPE=RelWithDebInfo
+cmake ../root_serialization/ -Dzstd_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/zstd-1.5.0-xio7hqq2lqv6twpxjbi3n2bbu6kmrzfx/lib/cmake/zstd  -DROOT_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/root-6.26.00-5bqqtsrl2kjwjawszrj5dqyking2ykyl/cmake -DTBB_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/intel-tbb-2021.3.0-m7mebj7ify5cexox3vrqu4tm4stmjvvr/lib64/cmake/TBB -DCMAKE_PREFIX_PATH="/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/lz4-1.9.3-kkxjuyx54ayccky3ltv3tsaxgq6luyhh;/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/zstd-1.5.0-xio7hqq2lqv6twpxjbi3n2bbu6kmrzfx" -Dnlohmann_json_DIR=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gcc-11.2.0/nlohmann-json-3.10.4-sn5qoaotixgvcu55m2gqjjhri447izjw/lib64/cmake/nlohmann_json -DCMAKE_CXX_COMPILER=/opt/gcc/11.2.0/bin/g++ -DHDF5_DIR=${HDF5_DIR} -DMPI_DIR=$CRAY_MPICH_DIR -DCMAKE_BUILD_TYPE=Debug
 ```
 
 * make -j10
@@ -42,4 +42,5 @@ export LD_LIBRARY_PATH=/global/u1/g/gartung/spack/opt/spack/cray-cnl7-haswell/gc
 
 `./threaded_io_test HDFSource=reco.h5 1 1 0 10 PDSOutputer=reco.pds`
 
+For running with parallel HDF5 module, there are two modules available that differs on event distribution; PHDFBatchEventsOutputer and PHDFBatchEventsV2Outputer
 `srun -n 4 ./mpi/mpi_threaded_io_test --mode=2 --source=RepeatingRootSource --ilist=input.txt --jt=64 --scale=0. --je=1 --nevents=1280 --useIMT=false --outputtype=PHDFBatchEventsOutputer --olist=output.txt`
