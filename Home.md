@@ -6,10 +6,6 @@ Welcome to the root_serialization wiki!
 
 * make a separate build directory for out of source build and cd into it. 
 
-* source ~gartung/spack/share/spack/setup-env.sh
-
-* spack env activate root-serialization-framework
-
 * module load cmake
 
 * module load cray-hdf5-parallel
