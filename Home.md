@@ -34,7 +34,7 @@ export ROOT_INCLUDE_PATH=/pscratch/sd/g/gartung/external/install/cms_miniaod_dic
 
 ```
 ```
-export LD_LIBRARY_PATH=/pscratch/sd/g/gartung/external/install/cms_miniaod_dict/lib:/pscratch/sd/g/gartung/spack/opt/spack/linux-sles15-zen3/gcc-12.3.0/root-master-bexdmk4ecpd2mr7zw4x4qfkbunek6qii/lib/root:/global/u1/g/gartung/pscratch/cce-ios/build:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=/pscratch/sd/g/gartung/external/build/cms_miniaod_dict/lib:/pscratch/sd/g/gartung/spack/opt/spack/linux-sles15-zen3/gcc-12.3.0/root-master-bexdmk4ecpd2mr7zw4x4qfkbunek6qii/lib/root:/global/u1/g/gartung/pscratch/cce-ios/build:$LD_LIBRARY_PATH
 ```
 
 `./threaded_io_test ReplicatedRootSource=/global/homes/s/ssehrish/cce-ios/250202_181_RECO.root 1 1 0 10 HDFOutputer=reco.h5`
