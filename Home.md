@@ -30,8 +30,7 @@ cmake ../root_serialization/ -DROOT_DIR=/pscratch/sd/g/gartung/spack/opt/spack/l
 ## Running code on Perlmutter
 
 ```
-export ROOT_INCLUDE_PATH=/pscratch/sd/g/gartung/external/install/cms_miniaod_dict/src:/pscratch/sd/g/gartung/external/install/fmt/include:/pscratch/sd/g/gartung/spack/opt/spack/linux-sles15-zen3/gcc-12.3.0/root-master-bexdmk4ecpd2mr7zw4x4qfkbunek6qii/include:$ROOT_INCLUDE_PATH
-
+export ROOT_INCLUDE_PATH=/pscratch/sd/g/gartung/external/src/cms_miniaod_dict:/pscratch/sd/g/gartung/external/install/clhep/include:/pscratch/sd/g/gartung/external/install/hepmc/include:/pscratch/sd/g/gartung/external/install/HepMC3/include:/pscratch/sd/g/gartung/external/install/oneTBB/include:/pscratch/sd/g/gartung/external/install/fmt/include:/pscratch/sd/g/gartung/spack/opt/spack/linux-sles15-zen3/gcc-12.3.0/root-master-bexdmk4ecpd2mr7zw4x4qfkbunek6qii/include/root:$ROOT_INCLUDE_PATH
 ```
 ```
 export LD_LIBRARY_PATH=/pscratch/sd/g/gartung/external/build/cms_miniaod_dict/lib:/pscratch/sd/g/gartung/spack/opt/spack/linux-sles15-zen3/gcc-12.3.0/root-master-bexdmk4ecpd2mr7zw4x4qfkbunek6qii/lib/root:/global/u1/g/gartung/pscratch/cce-ios/build:$LD_LIBRARY_PATH
